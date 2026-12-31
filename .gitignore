@@ -1,0 +1,5 @@
+node_modules/
+시험/결과/
+.env
+*.jks
+*.keystore
