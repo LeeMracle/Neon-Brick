@@ -1,0 +1,16 @@
+{
+  "name": "neon-brick",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node tools/문서점검.mjs",
+    "test": "node 시험/모두.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
